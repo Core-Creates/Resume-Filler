@@ -191,11 +191,11 @@ alex.reyes@example.com | (210) 555-0100
 San Antonio, TX
 
 Experience
-Chief Information Security Officer—The AI Cowboys
+Chief Information Security Officer—Northwind Systems
 San Antonio, Texas | Full-time | Nov 2025 - Present (9 months)
 Lead security operations and strategy for the organisation.
 
-Cyber Security Specialist—The AI Cowboys
+Cyber Security Specialist—Northwind Systems
 United States (Hybrid) | Contract | Oct 2025 - Dec 2025 (3 months)
 Delivered assessments and reporting.
 """
@@ -203,7 +203,7 @@ Delivered assessments and reporting.
     def test_the_role_comes_off_the_line_above(self) -> None:
         data = parse_resume_text(self.RESUME)
         assert data.positions[0].title == "Chief Information Security Officer"
-        assert data.positions[0].company == "The AI Cowboys"
+        assert data.positions[0].company == "Northwind Systems"
 
     def test_the_location_is_not_mistaken_for_the_employer(self) -> None:
         data = parse_resume_text(self.RESUME)

@@ -421,7 +421,7 @@ def extract_positions(lines: list[str]) -> list[Position]:
         title, company, location = "", "", ""
 
         # A third layout, and the one LinkedIn exports:
-        #   Chief Information Security Officer—The AI Cowboys
+        #   Chief Information Security Officer—Northwind Systems
         #   San Antonio, Texas | Full-time | Nov 2025 - Present
         # The role sits entirely on the line above and the date line carries
         # only location and employment type, so reading title and company off
